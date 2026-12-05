@@ -13,12 +13,9 @@ def read_parameters(filename):
     with open(filename, "r", encoding="utf-8") as parameter_file:
         for line in parameter_file:
             line = line.strip()
-            if not line:
-                continue
-            if ":" not in line:
-                raise ValueError(f"Line must use 'Label: value' format.")
-            key, value = line.split(":", maxsplit=1)
-            parameters[key.strip()] = value.strip()
+            if line:
+                key, value = line.split(":", maxsplit=1)
+                parameters[key.strip()] = value.strip()
     return parameters
 
 
