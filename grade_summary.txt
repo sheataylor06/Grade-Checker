@@ -1,11 +1,11 @@
 Grade Wanted: A
-Check-ins completed: 3
-EA's completed: 11
+Check-ins completed: 2
+EA's completed: 12
 PA's completed: 8
 Quizzes fully completed: 7
 
 In order to achieve a A grade, you need to complete the following:
-You have 0 check-ins remaining
-You have 1 EAs remaining
+You have 1 check-ins remaining
+You have 0 EAs remaining
 You have 0 PAs remaining
 You have 1 quizzes remaining

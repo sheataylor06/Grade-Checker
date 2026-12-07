@@ -1,6 +1,5 @@
 import pytest
 
-
 from programming_grade import classify_grade
 
 

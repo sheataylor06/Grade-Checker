@@ -1,8 +1,8 @@
 """
 Programmer: Shea Taylor 
 Class: ENSC 201-01, Fall 2026 
-Programming Assignment #6
-12/4/26 
+Exploration Assignment #19
+12/4/26
  
 Description: 
 This program will compute your grade in programming given the assignments you have completed
